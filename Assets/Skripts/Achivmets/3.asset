@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b1b7a925367f3d4fa6679b8f01416dd, type: 3}
+  m_Name: 3
+  m_EditorClassIdentifier: 
+  achivmentNumber: aaa
+  unlocType: 0
+  achiwmentType: 1
+  worldType: 2
+  weponType: 1
+  characterType: 0
+  isDone:
+    IsDone: 0
+  achivmentDiscription: "\u041F\u0440\u043E\u0436\u0438\u0432\u0438 5 \u043C\u0438\u043D\u0443\u0442
+    \u0441 \u0410\u0412\u041F"
+  zombiKils: 100
+  lifeTymeMin: 5
+  whatInUbgreat: {fileID: 11400000, guid: 6d14920d77dde944785a318356922f1e, type: 2}
+  abgreatsIn: {fileID: 11400000, guid: 174864ef6ea1e5b4bafd660ed5ab0d43, type: 2}
+  weponButtonNumber: 0
+  achivmentAnimsprite: {fileID: 0}

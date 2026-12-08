@@ -112,3 +112,31 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# ============================================================
+# Материалы курсовой работы (отчёт, презентация, диаграммы)
+# Исключаем из репозитория — здесь должен быть только код игры.
+# ============================================================
+
+# Документы отчёта и презентации + условия (в Assets)
+/Assets/Отчет_КР.docx
+/Assets/Отчет_КР.docx.meta
+/Assets/Отчет_КР.backup.docx
+/Assets/Отчет_КР.backup.docx.meta
+/Assets/Презентация_КР.pptx
+/Assets/Презентация_КР.pptx.meta
+/Assets/Курсовая работа усл.pdf
+/Assets/Курсовая работа усл.pdf.meta
+
+# Папки ассетов для отчёта и презентации
+/Assets/_report_assets/
+/Assets/_report_assets.meta
+/Assets/_present_assets/
+/Assets/_present_assets.meta
+
+# Исходники диаграмм (mermaid)
+/_diagrams/
+
+# Временные скрипты/тексты, которыми наполнялся отчёт
+/_*.py
+/_*.txt

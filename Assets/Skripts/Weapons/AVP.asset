@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d908cb9d8f9e02a4295d95103a06bead, type: 3}
+  m_Name: AVP
+  m_EditorClassIdentifier: 
+  Name: AVP
+  stats:
+    Damage: 120
+    TimeToAtac: 1.2
+    numberOfAtaks: 1
+    buletSkale: 1
+    syze: 0.6
+    weponSpawnPosition: {x: 0, y: -0.15, z: 0}
+    ricochets: 0
+  weponBazePrefab: {fileID: 3053950823128077531, guid: 34691a43bd5e5bd47b7b07a603c9720d, type: 3}
+  ubgreats:
+  - {fileID: 11400000, guid: 03c5279b1642a604993d0817c9e530b4, type: 2}
+  - {fileID: 11400000, guid: 5dfeebc0fc28c99489879c09f4c95678, type: 2}
+  - {fileID: 11400000, guid: 6c7d4fd98ca13114bbbce78f821832fb, type: 2}
+  - {fileID: 11400000, guid: a273fc0323f4e714fa1d269011db661b, type: 2}
+  weponType: 1

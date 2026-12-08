@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d908cb9d8f9e02a4295d95103a06bead, type: 3}
+  m_Name: Shotgun
+  m_EditorClassIdentifier: 
+  Name: Shotgun
+  stats:
+    Damage: 30
+    TimeToAtac: 0.8
+    numberOfAtaks: 6
+    buletSkale: 1.2
+    syze: 0.35
+    weponSpawnPosition: {x: 0, y: -0.3, z: 0}
+    ricochets: 0
+    spread: 20
+  weponBazePrefab: {fileID: 1131147178595228822, guid: 48e91dfea30559747a1a9c91feba810e, type: 3}
+  ubgreats:
+  - {fileID: 11400000, guid: 03c5279b1642a604993d0817c9e530b4, type: 2}
+  - {fileID: 11400000, guid: a273fc0323f4e714fa1d269011db661b, type: 2}
+  - {fileID: 11400000, guid: 5dfeebc0fc28c99489879c09f4c95678, type: 2}
+  - {fileID: 11400000, guid: 6c7d4fd98ca13114bbbce78f821832fb, type: 2}
+  weponType: 2

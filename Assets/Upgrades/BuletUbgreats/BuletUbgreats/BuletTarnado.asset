@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34c7f4cf1a872ef4a9998d22bf9464d4, type: 3}
+  m_Name: BuletTarnado
+  m_EditorClassIdentifier: 
+  ubgreatType: 1
+  buletEfect: 0
+  Name: 
+  Description: "\u0412\u044B \u043D\u0430\u0447\u0438\u043D\u0430\u0435\u0442\u0435
+    \u0441\u0442\u0440\u0435\u043B\u044F\u0442\u044C \u0432\u043E \u0432\u0441\u0435
+    \u0441\u0442\u043E\u0440\u043E\u043D\u044B, +8 \u043F\u0443\u043B\u044C \u0437\u0430
+    \u0432\u044B\u0441\u0442\u0440\u0435\u043B"
+  ikon: {fileID: -1615642604, guid: 33793a4ff8a7abf44997848e5251dfda, type: 3}
+  weponData: {fileID: 11400000, guid: 0d31d5eaf7edf6b458a001137c2abe08, type: 2}
+  wepomUbgreatsStats:
+    Damage: 0
+    TimeToAtac: 0
+    numberOfAtaks: 8
+    buletSkale: 0
+    syze: 0
+    weponSpawnPosition: {x: 0, y: 0, z: 0}
+    ricochets: 0
+    spread: 180
+  ubgreatTre: []
+  ubgreat: {fileID: 0}
+  ubgreatStats:
+    helsUp: 0
+    RegenerationUp: 0
+    returnRotation: 0
+    isDamagReturn: 0

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54da756758d3eb74d8f0fef1b9ff04fc, type: 3}
+  m_Name: ZombiNegr
+  m_EditorClassIdentifier: 
+  Name: 
+  ZombiPrefab: {fileID: 6176705810306923498, guid: ddcaec6a1aeff4346acb074945c7d764, type: 3}
+  enemyStats:
+    Hels: 100
+    ZombiDamage: 35
+    normalSped: 0.1
+    EnemiXP: 25

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 792d260b8fd490046ae13db01d4e80ff, type: 3}
+  m_Name: Bandit
+  m_EditorClassIdentifier: 
+  stats:
+    MaxHP: 100
+    regen: 0
+    sped: 10.5
+    syze: 1
+    notWepon: 0
+  characterType: 1
+  startingSprite: {fileID: 9183378621251583380, guid: 827e22ea82f85724389a78964750535f, type: 3}
+  startingWepon: {fileID: 11400000, guid: dd74d0bc8d8fbe8439daaae3402be55f, type: 2}

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34c7f4cf1a872ef4a9998d22bf9464d4, type: 3}
+  m_Name: TersUp
+  m_EditorClassIdentifier: 
+  ubgreatType: 1
+  buletEfect: 0
+  Name: TersUp
+  Description: "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C \u0441\u0442\u0440\u0435\u043B\u044C\u0431\u044B"
+  ikon: {fileID: -1641543702, guid: 649ed60d68e8112459ae79f4c8c0ee61, type: 3}
+  weponData: {fileID: 11400000, guid: 0d31d5eaf7edf6b458a001137c2abe08, type: 2}
+  wepomUbgreatsStats:
+    Damage: 0
+    TimeToAtac: -0.2
+    numberOfAtaks: 0
+    buletSkale: 0
+    syze: 0
+  ubgreatTre:
+  - {fileID: 11400000, guid: bb3e7a2e5dfa9534cba3ec6ce46ffa6d, type: 2}
+  ubgreat: {fileID: 0}
+  ubgreatStats:
+    helsUp: 0
+    RegenerationUp: 0
+    returnRotation: 0
+    isDamagReturn: 0
